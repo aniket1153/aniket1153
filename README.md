@@ -19,6 +19,7 @@
 
 I'm a Software Developer from Pune, India, passionate about building modern web applications, mobile experiences, and scalable backend systems.
 
+
 Currently working with React Native and the MERN stack while expanding my knowledge of backend architecture, AI integration, and cloud technologies.
 
 - 💻 Developing modern web and mobile applications.
@@ -28,6 +29,7 @@ Currently working with React Native and the MERN stack while expanding my knowle
 - 🤖 Exploring Generative AI, LLM APIs, and AI Agents.
 - ☁️ Learning Docker, AWS, Linux, and CI/CD.
 - 🚀 Building practical projects to strengthen engineering skills.
+- 🏥 **Healthcare Integrations:** Hands-on experience with ABHA / ABDM integration and healthcare application workflows.
 
 **My Direction:** Full-Stack Engineering + AI Integration + Cloud & DevOps.
 
@@ -58,6 +60,23 @@ Currently working with React Native and the MERN stack while expanding my knowle
 - Improved application functionality through debugging and testing.
 
 ---
+
+### 🏥 ABHA Integration — Setu (One World One Health)
+
+Worked on end-to-end ABHA integration within the Setu mobile application.
+
+- Integrated ABHA-related REST APIs into the React Native application.
+- Implemented API authentication and token-based request handling.
+- Worked on ABHA account-related workflows and health locker integrations.
+- Integrated health document and report-related workflows.
+- Implemented API responses, error handling, and navigation flows.
+- Worked with ABDM integration requirements and sandbox testing.
+
+**Technologies:** React Native, JavaScript, REST APIs, Axios, Firebase, ABHA / ABDM.
+### Healthcare Technology & Integrations
+
+![ABHA](https://img.shields.io/badge/ABHA-Integration-0D9488?style=for-the-badge)
+![ABDM](https://img.shields.io/badge/ABDM-Integration-2563EB?style=for-the-badge)
 
 ## 🛠️ Technical Skills
 
