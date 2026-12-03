@@ -1,264 +1,239 @@
-<!-- ======================= HERO SECTION ======================= -->
+# 👨‍💻 Aniket Joshi
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Aniket%20Joshi&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Software%20Developer%20%E2%80%A2%20React%20Native%20%E2%80%A2%20Full%20Stack&descAlignY=55&descSize=18" width="100%" alt="Header Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1A,45:142B52,100:2563EB&height=230&section=header&text=Aniket%20Joshi&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Mobile%20Engineering%20%7C%20AI%20Integration&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
 
-<!-- Reliable Tech Avatar (Replaces Profile Photo) -->
-<img src="https://api.dicebear.com/7.x/bottts/svg?seed=AniketJoshi&backgroundColor=0d1117" width="150" height="150" style="border-radius: 50%; border: 4px solid #1f6feb; margin-top: -30px; margin-bottom: 15px;" alt="Tech Avatar"/>
+### Building applications. Exploring AI. Engineering solutions.
 
-<!-- Role Badges -->
-<br/>
-<img src="https://img.shields.io/badge/Role-Software_Developer-1f6feb?style=for-the-badge&logo=code&logoColor=white" alt="Role"/>
-<img src="https://img.shields.io/badge/Specialty-React_Native_%7C_Full_Stack-1f6feb?style=for-the-badge&logo=react&logoColor=white" alt="Specialty"/>
-
-<br/><br/>
-
-<h3>👋 Hi, I'm Aniket Joshi</h3>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&center=true&vCenter=true&width=650&lines=Building+Scalable+Applications;React+Native+%7C+Node.js+%7C+Backend;Learning+DevOps+%7C+Docker+%7C+AWS;Exploring+AI+%26+Cloud+Engineering" alt="Typing SVG"/>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/aniket-joshi-388b81207">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:joshianiket264@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/aniket1153">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=aniket1153&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/aniket1153?style=for-the-badge&color=1f6feb&label=FOLLOWERS&logo=github" alt="Followers"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%" width="100%" alt="divider"/>
-
-<!-- ======================= ABOUT ME ======================= -->
-
-## 🧑‍💻 About Me
-
-I am a **Software Developer** based in **Pune, Maharashtra, India**, focused on building modern mobile and web applications. My career direction is to become a strong **Full-Stack + DevOps-oriented Software Developer**.
-
-- 📱 **Current Focus:** React Native, React.js, and backend API integration.
-- 🌐 **Full Stack:** Node.js, Express.js, MongoDB, and REST APIs.
-- ⚙️ **DevOps & Cloud:** Actively learning Docker, CI/CD, AWS, and Linux.
-- 🤖 **AI/GenAI:** Exploring AI agents, LLM APIs, and AI-powered applications.
-- 🎯 **Goal:** Bridging the gap between robust frontend experiences and scalable backend/DevOps infrastructure.
-
----
-
-<!-- ======================= PROFESSIONAL JOURNEY ======================= -->
-
-## 💼 Professional Journey
-
-### Software Developer (React Native) | eHealthSystem Healthcare Limited
-**Feb 2026 – Present** | Pune, Maharashtra
-
-Working on the healthcare product **Setu — One World One Health**. My responsibilities include:
-- Developing cross-platform mobile applications using **React Native** and **JavaScript**.
-- Integrating **REST APIs** using **Axios**, handling authentication and authorization flows.
-- Implementing **Firebase** services, **Push Notifications (FCM)**, and **Deep Linking**.
-- Working on healthcare modules, including **ABHA / ABDM** integrations, document uploads, and reports.
-- Debugging Android native issues, network proxy problems, and production/staging bugs.
-- Utilizing tools like **Android Studio, Gradle, Metro, and Git** for development and deployment.
-
-### Full Stack Developer Intern | DevfIA
-**May 2025 – Nov 2025** | 6 Months
-
-- Developed and maintained web applications using the **MERN stack** (MongoDB, Express, React, Node.js).
-- Built responsive frontend components and robust backend APIs.
-- Implemented **JWT-based authentication** and handled complex API integrations.
-- Focused on debugging, performance improvements, and real-world software development workflows.
-
-### Education
-- **Master of Computer Applications (MCA)** — Vishwakarma University, Pune (2025)
-  - *Roles:* Class Representative (CR), Placement Coordinator
-- **Bachelor of Computer Applications (BCA)** — H. V. Desai College, Pune (Savitribai Phule Pune University)
-  - *CGPA:* 8.10
-
----
-
-<!-- ======================= TECH STACK ======================= -->
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Frontend & Mobile**
-
-<img src="https://skillicons.dev/icons?i=js,react,reactnative,redux,tailwind,html,css" alt="Frontend"/>
-
-<br/><br/>
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Backend"/>
-
-<br/><br/>
-
-**DevOps, Cloud & Tools**
-
-<img src="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,nginx,redis,git,github,vscode,postman" alt="DevOps & Tools"/>
+<a href="https://www.linkedin.com/in/aniket-joshi-388b81207"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/aniket1153"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://aniketnew11portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="mailto:joshianiket264@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
 ---
 
-<!-- ======================= CURRENTLY LEARNING ======================= -->
+## 👋 About Me
 
-## 📈 Currently Learning
+I'm a Software Developer from Pune, India, passionate about building modern web applications, mobile experiences, and scalable backend systems.
 
-I am actively upskilling to strengthen my backend and DevOps foundation. My current learning roadmap includes:
+Currently working with React Native and the MERN stack while expanding my knowledge of backend architecture, AI integration, and cloud technologies.
 
-- **JavaScript:** Deep dive into ES6+, Promises, Async/Await, Closures, and DOM concepts.
-- **Backend:** Advanced REST API design, Redis caching, Rate Limiting, and API security.
-- **DevOps:** Linux fundamentals, Docker, CI/CD pipelines, GitHub Actions, AWS, and Nginx.
-- **AI / GenAI:** Integrating LLM APIs into full-stack applications and building AI automation.
+- 💻 Developing modern web and mobile applications.
+- 📱 Building cross-platform applications with React Native.
+- ⚙️ Designing REST APIs using Node.js and Express.js.
+- 🗄️ Working with MongoDB and PostgreSQL.
+- 🤖 Exploring Generative AI, LLM APIs, and AI Agents.
+- ☁️ Learning Docker, AWS, Linux, and CI/CD.
+- 🚀 Building practical projects to strengthen engineering skills.
+
+**My Direction:** Full-Stack Engineering + AI Integration + Cloud & DevOps.
 
 ---
 
-<!-- ======================= PROJECTS ======================= -->
+## 💼 Professional Experience
+
+### Software Developer — eHealthSystem Healthcare Limited
+
+`February 2026 – Present` | Pune, India
+
+- Developing cross-platform mobile applications using React Native and JavaScript.
+- Building and integrating REST APIs.
+- Implementing Firebase Authentication and Push Notifications.
+- Working on deep linking and application navigation flows.
+- Contributing to ABHA / ABDM integrations and document management.
+- Debugging Android application issues and resolving production bugs.
+- Working with Android Studio, Gradle, Metro, and Git.
+
+### Full Stack Developer Intern — DevifAI
+
+`May 2025 – November 2025` | 6 Months
+
+- Developed web applications using the MERN stack.
+- Created responsive frontend components using React.js.
+- Developed backend APIs using Node.js and Express.js.
+- Worked with JWT authentication and API integrations.
+- Improved application functionality through debugging and testing.
+
+---
+
+## 🛠️ Technical Skills
+
+<div align="center">
+
+### Frontend & Mobile Development
+
+<img src="https://skillicons.dev/icons?i=js,react,redux,tailwind,html,css" />
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma" />
+
+### AI & Generative AI
+
+<img src="https://img.shields.io/badge/Generative_AI-Exploring-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLM_APIs-Learning-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI_Agents-Exploring-0891B2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Prompt_Engineering-Learning-9333EA?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG_Fundamentals-Learning-0D9488?style=for-the-badge" />
+
+### DevOps & Cloud
+
+<img src="https://skillicons.dev/icons?i=docker,aws,linux,nginx,githubactions" />
+
+### Tools & Development Environment
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,androidstudio" />
+
+</div>
+
+---
+
+## 🤖 AI & GenAI Learning Journey
+
+I'm exploring how Artificial Intelligence can be integrated into real-world software applications.
+
+**Areas I'm Exploring:**
+
+- **Generative AI:** Understanding LLMs and their practical applications.
+- **LLM Integration:** Connecting AI models to full-stack applications through APIs.
+- **AI Agents:** Understanding autonomous workflows, tools, and function calling.
+- **Prompt Engineering:** Designing effective prompts and structured AI interactions.
+- **RAG Fundamentals:** Learning retrieval-augmented generation and knowledge-based applications.
+- **AI Automation:** Exploring ways to automate repetitive tasks using AI.
+- **AI-Powered Products:** Building useful AI features into existing applications.
+
+**Goal:** Become a software engineer who can build complete applications and integrate AI capabilities into them.
+
+---
 
 ## 🚀 Featured Projects
 
-*Note: Replace the links below with your actual repository links from your GitHub profile.*
+### 01. BuildMate — Project Management Platform
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A full-stack project management platform designed to help teams organize projects, manage tasks, collaborate, and track productivity.
 
-<h3>🏥 Healthcare & Telemedicine Platform</h3>
+**Key Focus Areas:**
+- User authentication and authorization.
+- Project and task management.
+- Team collaboration.
+- PostgreSQL database design.
+- Scalable backend API architecture.
 
-A healthcare-focused mobile application covering doctor appointments, health records, and ABHA-related workflows.
+**Technology Stack:** React.js, Tailwind CSS, Node.js, Express.js, PostgreSQL, Prisma.
 
-**Tech:** React Native, Node.js, REST APIs, Firebase
-
-<br/>
-<a href="https://github.com/aniket1153?tab=repositories">
-  <img src="https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Repo"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🛒 OutfitHub</h3>
-
-A full-stack e-commerce application with product management, authentication, shopping cart, and order management.
-
-**Tech:** React, Node.js, Express, MongoDB
-
-<br/>
-<a href="https://github.com/aniket1153?tab=repositories">
-  <img src="https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Repo"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>⚡ QuickPick</h3>
-
-A quick-commerce inspired application for browsing products and managing grocery orders.
-
-**Tech:** React, Node.js, Express, MongoDB
-
-<br/>
-<a href="https://github.com/aniket1153?tab=repositories">
-  <img src="https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Repo"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🔗 View More</h3>
-
-Explore more of my backend, frontend, and mobile application projects directly on my GitHub profile.
-
-<br/>
-<a href="https://github.com/aniket1153?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_Repositories-1f6feb?style=flat-square&logo=github&logoColor=white" alt="Repos"/>
-</a>
-
-</td>
-</tr>
-</table>
+**Status:** In Development
 
 ---
+
+### 02. AI-Powered Student Collaboration Platform
+
+A platform designed to help students collaborate, share knowledge, and work together on academic projects.
+
+**Technology Stack:** React.js, Node.js, Express.js, MongoDB.
+
+**Status:** Working Project
+
 ---
 
-<!-- ======================= PORTFOLIO ======================= -->
+### 03. Setu — One World One Health
 
-## 🌐 My Portfolio
+A professional mobile application development project involving cross-platform mobile development, API integration, authentication, notifications, and ABHA-related workflows.
 
-<div align="center">
+**Technology Stack:** React Native, JavaScript, Firebase, REST APIs.
 
-I have built a dedicated portfolio website to showcase my work, skills, and professional journey in detail.
+**Note:** Professional project. Source code is not publicly available.
 
-<br/>
-
-<a href="https://aniketnew11portfolio.vercel.app" target="_blank">
-  <img src="https://img.shields.io/badge/Visit_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-
-</div>
-
-<!-- ======================= GITHUB STATS ======================= -->
+---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=aniket1153&show_icons=true&theme=tokyonight&bg_color=0d1117&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniket1153&layout=compact&theme=tokyonight&bg_color=0d1117&hide_border=true&langs_count=6" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aniket1153&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniket1153&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=aniket1153&theme=tokyonight&background=0d1117&hide_border=true" alt="Streak Stats"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=aniket1153&theme=github-dark-blue&hide_border=true&background=0D1117" />
 
 </div>
 
 ---
 
-<!-- ======================= CONTRIBUTION ACTIVITY ======================= -->
 
-## 🐍 Contribution Activity
+## 📊 GitHub Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aniket1153/aniket1153/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+### 🐍 My Coding Journey
+
+<img src="https://raw.githubusercontent.com/aniket1153/aniket1153/output/github-contribution-grid-snake.svg"
+     width="100%"
+     alt="GitHub Contribution Snake Animation" />
+
+<br/><br/>
+
+### 📅 My Yearly Contributions
+
+<img src="https://ghchart.rshah.org/2563EB/aniket1153"
+     width="100%"
+     alt="Aniket Joshi GitHub Contribution Calendar" />
 
 </div>
 
+
+## 📚 Currently Learning
+
+| Area | Learning Focus |
+|---|---|
+| JavaScript | Advanced concepts, async programming, closures |
+| React & React Native | Architecture, performance, state management |
+| Backend | API security, scalable architecture, authentication |
+| Database | PostgreSQL, Prisma, Redis, query optimization |
+| AI / GenAI | LLM APIs, AI Agents, RAG fundamentals |
+| DevOps | Docker, Linux, AWS, CI/CD, Nginx |
+
 ---
 
-<!-- ======================= CONNECT ======================= -->
+## 🎓 Education
+
+**Master of Computer Applications (MCA)**  
+Vishwakarma University, Pune — 2025
+
+**Bachelor of Computer Applications (BCA)**  
+H. V. Desai College, Pune — Savitribai Phule Pune University
+
+CGPA: 8.10
+
+---
 
 ## 📫 Let's Connect
 
 <div align="center">
 
-I am always open to discussing **software development, backend engineering, DevOps, cloud, AI, and interesting technical projects.**
+I'm always interested in connecting with developers, discussing new technologies, exploring AI applications, and building meaningful software products.
 
-<br/>
+<a href="https://www.linkedin.com/in/aniket-joshi-388b81207"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-<a href="https://www.linkedin.com/in/aniket-joshi-388b81207">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:joshianiket264@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+<a href="https://aniketnew11portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Explore_My_Work-2563EB?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+
+<a href="mailto:joshianiket264@gmail.com"><img src="https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Footer"/>
+<img src="https://komarev.com/ghpvc/?username=aniket1153&style=flat-square&color=2563EB&label=PROFILE+VIEWS" />
 
-### ⭐ Keep building. Keep learning. Keep shipping. 🚀
+
+<div align="center">
+
+### 💻 Code with Purpose.
+### 🤖 Explore AI. Build Intelligent Solutions.
+### 🚀 Grow Every Day. Create Something Meaningful.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1A,45:142B52,100:2563EB&height=120&section=footer" width="100%" />
 
 </div>
